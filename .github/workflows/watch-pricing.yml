@@ -1,0 +1,42 @@
+name: Watch Official Pricing Pages
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # Daily at 07:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check official pricing pages
+        id: check
+        run: python scripts/watch_official_pricing.py
+
+      - name: Save updated hashes
+        if: steps.check.outputs.has_changes == 'true'
+        run: |
+          git config user.name "pricing-watcher"
+          git config user.email "pricing-watcher@users.noreply.github.com"
+          git add data/page_hashes.json reports/diff_summary.md
+          git diff --cached --quiet || git commit -m "chore: update official pricing page hashes"
+          git push
+
+      - name: Alert on change or fetch warning
+        if: steps.check.outputs.has_changes == 'true' || steps.check.outputs.has_errors == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "Official pricing check alert ($(date -u +%Y-%m-%d))" \
+            --body-file reports/diff_summary.md
