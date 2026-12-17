@@ -1,0 +1,7 @@
+{
+  "openai": "https://openai.com/api/pricing/",
+  "anthropic": "https://www.anthropic.com/pricing",
+  "google_gemini": "https://ai.google.dev/gemini-api/docs/pricing",
+  "deepseek": "https://api-docs.deepseek.com/quick_start/pricing",
+  "mistral": "https://mistral.ai/pricing/"
+}
