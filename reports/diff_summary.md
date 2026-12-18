@@ -1,13 +1,9 @@
-## Official Pricing Page Check (2026-12-17T10:28:13Z)
+## Official Pricing Page Check (2026-12-18T02:14:04Z)
 - Providers checked: **5**
-- Pages changed/seeded: **4**
-- Errors: **1**
+- Pages changed/seeded: **3**
+- Errors: **0**
 
 ### Changed Pages
-- **openai**: seeded (https://openai.com/api/pricing/)
-- **anthropic**: seeded (https://www.anthropic.com/pricing)
-- **deepseek**: seeded (https://api-docs.deepseek.com/quick_start/pricing)
-- **mistral**: seeded (https://mistral.ai/pricing/)
-
-### Fetch Warnings
-- google_gemini: page too short (60 chars) — likely JS/bot block
+- **anthropic**: 7718394ef54fab70 -> e2752662570a699a (https://www.anthropic.com/pricing)
+- **google_gemini**: seeded (https://cloud.google.com/model-garden/pricing)
+- **mistral**: ca1f6e04f30027e9 -> 12df7a46fcbbb542 (https://mistral.ai/pricing/)

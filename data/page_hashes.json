@@ -1,6 +1,7 @@
 {
-  "anthropic": "7718394ef54fab70",
+  "anthropic": "e2752662570a699a",
   "deepseek": "c5679ae13555504a",
-  "mistral": "ca1f6e04f30027e9",
+  "google_gemini": "4c40313b0b255903",
+  "mistral": "12df7a46fcbbb542",
   "openai": "edadc339753f5a2d"
 }
