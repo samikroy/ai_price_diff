@@ -1,8 +1,7 @@
-## Official Pricing Page Check (2026-12-19T02:13:12Z)
+## Official Pricing Page Check (2026-12-22T02:14:24Z)
 - Providers checked: **5**
-- Pages changed/seeded: **2**
+- Pages changed/seeded: **1**
 - Errors: **0**
 
 ### Changed Pages
-- **openai**: edadc339753f5a2d -> f32bfa8487e2f611 (https://openai.com/api/pricing/)
-- **google_gemini**: 4c40313b0b255903 -> dab98a18ad384180 (https://cloud.google.com/model-garden/pricing)
+- **anthropic**: e2752662570a699a -> 623a9535db3966c8 (https://www.anthropic.com/pricing)
