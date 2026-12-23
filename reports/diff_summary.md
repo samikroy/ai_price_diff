@@ -1,7 +1,7 @@
-## Official Pricing Page Check (2026-12-22T02:14:24Z)
+## Official Pricing Page Check (2026-12-23T02:14:25Z)
 - Providers checked: **5**
 - Pages changed/seeded: **1**
 - Errors: **0**
 
 ### Changed Pages
-- **anthropic**: e2752662570a699a -> 623a9535db3966c8 (https://www.anthropic.com/pricing)
+- **mistral**: 12df7a46fcbbb542 -> 94733223f4324250 (https://mistral.ai/pricing/)
